@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.13/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "vcs": {
     "enabled": true,
     "clientKind": "git",
@@ -33,7 +33,9 @@
         "noDuplicateObjectKeys": "error",
         "noFallthroughSwitchClause": "error",
         "noImportCycles": "error",
-        "noDuplicateDependencies": "error"
+        "noDuplicateDependencies": "error",
+        "noDuplicateSelectors": "error",
+        "noEmptyObjectKeys": "error"
       },
       "security": {
         "noBlankTarget": "error",
@@ -49,10 +51,7 @@
       "nursery": {
         "noFloatingPromises": "error",
         "noUselessTypeConversion": "error",
-        "useAwaitThenable": "error",
-        "useReduceTypeParameter": "error",
-        "noDuplicateSelectors": "error",
-        "noEmptyObjectKeys": "error"
+        "useAwaitThenable": "error"
       },
       "style": {
         "noNegationElse": "error",
@@ -60,6 +59,7 @@
         "useConst": "error",
         "useDefaultParameterLast": "error",
         "useDefaultSwitchClause": "error",
+        "useReduceTypeParameter": "error",
         "useSelfClosingElements": "error",
         "useExportType": "error",
         "useImportType": {

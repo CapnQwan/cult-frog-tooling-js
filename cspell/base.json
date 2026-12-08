@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/v10.7.0/cspell.schema.json",
+  "version": "0.2",
+  "language": "en-GB",
+  "useGitignore": true,
+  "ignorePaths": ["**/.git/**", "pnpm-lock.yaml"],
+  "words": ["assignability", "gamedev", "lerp", "npmjs", "Vite", "vitest", "webgpu", "wgsl"],
+  "ignoreWords": ["Capn", "dbaeumer", "esbenp", "Qwan", "rvest"],
+  "languageSettings": [
+    {
+      "languageId": "markdown",
+      "ignoreRegExpList": ["/^\\s*```[\\s\\S]*?^\\s*```/gm", "/`[^`\\n]+`/g"]
+    }
+  ]
+}

@@ -1,84 +1,22 @@
-# =========================
-# Dependencies
-# =========================
+# Dependencies. Vitest keeps its cache in node_modules/.vite, so this covers that too.
 node_modules/
-.pnpm-store/
 
-# =========================
-# Build outputs
-# =========================
-dist/
-build/
-out/
+# Coverage reports from `vitest run --coverage`.
 coverage/
-*.tsbuildinfo
 
-# =========================
-# Logs
-# =========================
-logs/
+# Logs.
 *.log
-npm-debug.log*
-pnpm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
-# =========================
-# Environment files
-# =========================
+# Environment files, kept out so a local npm token can't be committed by mistake.
 .env
-.env.local
-.env.*.local
+.env.*
 
-# =========================
-# OS junk
-# =========================
+# OS files.
 .DS_Store
 Thumbs.db
 
-# =========================
-# Editors / IDEs
-# =========================
+# Editors. Shared VS Code settings stay committable so the Biome setup can be shared.
+.idea/
 .vscode/*
-# Shared editor config is committed so everyone gets Biome as the formatter.
 !.vscode/settings.json
 !.vscode/extensions.json
-!.vscode/launch.json
-!.vscode/tasks.json
-.idea/
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-
-# =========================
-# Vite / modern bundlers
-# =========================
-.vite/
-.cache/
-.parcel-cache/
-.turbo/
-.swc/
-
-# =========================
-# Testing
-# =========================
-jest-cache/
-vitest-cache/
-
-# =========================
-# Misc tooling
-# =========================
-.eslintcache
-.prettiercache
-
-# =========================
-# Pre commit hooks
-# =========================
-.pre-commit-config.yaml
-
-# =========================
-# Optional: local tooling state
-# =========================
-.tmp/
-temp/

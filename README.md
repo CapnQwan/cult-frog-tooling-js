@@ -41,7 +41,7 @@ pnpm add -D @cult-frog/tooling
 
 ```jsonc
 {
-  "extends": ["@cult-frog/tooling/biome/base"],
+  "extends": ["@cult-frog/tooling/biome/base"]
 }
 ```
 
@@ -60,6 +60,21 @@ export default baseVitestConfig({
 ```
 
 `aliasName` is the only thing every package needs to set — it aliases the package's own name to `src/index.ts` so a package's tests import it. Pass `testOverrides` for anything else that needs to differ per package.
+
+### Spelling (optional)
+
+Install `cspell` (it needs Node 22.18 or later) and add a `cspell.json`:
+
+```json
+{
+  "import": ["@cult-frog/tooling/cspell/base"],
+  "words": ["slerp", "quat"]
+}
+```
+
+The base checks British English and holds the words every package shares. Add words specific to the package to its own `words` list. In TypeScript, cspell still accepts US spellings that platform APIs use, such as `color`. In Markdown, inline code and fenced code blocks are skipped, so write API names in backticks.
+
+Add `"check:spelling": "cspell lint --no-progress --dot \"**\""` to the package's scripts.
 
 ### package.json scripts
 

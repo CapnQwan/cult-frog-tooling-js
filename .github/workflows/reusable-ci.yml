@@ -12,7 +12,7 @@ on:
         description: Node.js version to run the checks on.
         type: string
         required: false
-        default: "20.19"
+        default: "22.18"
       run-build:
         description: Whether to run the package build step.
         type: boolean

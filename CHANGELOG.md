@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- `cspell/base`, a shared spell-check config for packages to import from their own `cspell.json`, adding their own `words`. It checks British English (`en-GB`). In TypeScript the programming dictionaries still accept US spellings, because platform APIs such as `color` use them, so British spelling is only enforced in prose. In Markdown, inline code and fenced code blocks are skipped, so API names in docs aren't flagged. `cspell` is an optional peer dependency (`^10.0.0`).
+
+### Changed
+
+- `biome/base` now needs Biome 2.6 or later. `useReduceTypeParameter` moved from `nursery` to `style`, and `noDuplicateSelectors` and `noEmptyObjectKeys` moved from `nursery` to `suspicious`, so the config fails to load on Biome 2.5.
+- Node 22.18 or later is now required (`engines`), matching cspell 10. The `reusable-ci.yml` `node-version` default is now `22.18`.
+
 ## [0.1.3] - 2026-10-11
 
 ### Added
