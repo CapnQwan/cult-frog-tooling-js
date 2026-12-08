@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-08
+
 ### Added
 
 - `cspell/base`, a shared spell-check config for packages to import from their own `cspell.json`, adding their own `words`. It checks British English (`en-GB`). In TypeScript the programming dictionaries still accept US spellings, because platform APIs such as `color` use them, so British spelling is only enforced in prose. In Markdown, inline code and fenced code blocks are skipped, so API names in docs aren't flagged. `cspell` is an optional peer dependency (`^10.0.0`).
